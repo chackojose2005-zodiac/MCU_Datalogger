@@ -1,0 +1,8 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "DS1337S_") (type "KiCad") (uri "C:/Users/Admin/Downloads/DS1337S_.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty") (options "") (descr ""))
+	(lib (name "atmega328p") (type "KiCad") (uri "C:/Users/Admin/OneDrive/Desktop/atmega328p.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "C:/Users/Admin/OneDrive/Desktop/Library.pretty") (options "") (descr ""))
+	(lib (name "DS1337S+") (type "KiCad") (uri "C:/Users/Admin/OneDrive/Desktop/DS1337S+.pretty") (options "") (descr ""))
+)
